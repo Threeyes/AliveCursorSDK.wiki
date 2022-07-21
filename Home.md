@@ -1,1 +1,1 @@
-Welcome to the AliveCursorSDK wiki!
+You can use this SDK to upload workshop Item for [AliveCursor](https://store.steampowered.com/app/1606490) in Steam.
