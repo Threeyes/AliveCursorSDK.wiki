@@ -3,10 +3,10 @@
 
 ***
 
-* **[🏰 Home](Home.md)**
+* **[🏰 Home](Home)**
 * **[⚙️ 1. Setup SDK](1.-Setup-SDK)**
-* **[📋 2. Item Manager](2.-Item-Manager.md)**
-* **[🔧 3. Edit item](3.-Edit-item.md)**
-* **[📦 4. Build item](4.-Build-item.md)**
-* **[🚀 5. Upload item](5.-Upload-item.md)**
-* **[🌟 6. Tips](6.-Tips.md)**
+* **[📋 2. Item Manager](2.-Item-Manager)**
+* **[🔧 3. Edit item](3.-Edit-item)**
+* **[📦 4. Build item](4.-Build-item)**
+* **[🚀 5. Upload item](5.-Upload-item)**
+* **[🌟 6. Tips](6.-Tips)**
