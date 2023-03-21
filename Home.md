@@ -1,5 +1,5 @@
 Welcome to the AliveCursor wiki.
-Follow this [guide](https://github.com/Threeyes/AliveCursorSDK) to create project and install sdk, then you can use the SDK to create&upload workshop Item to [AliveCursor](https://store.steampowered.com/app/1606490)'s workshop.
+Follow this [guide](https://github.com/Threeyes/AliveCursorSDK) to create project and install sdk, then you can use the SDK to create&upload Item to AliveCursor's [Workshop](https://steamcommunity.com/app/1606490/workshop/).
 
 # Note
 * This tutorial assume that you know about how to work with Unity Editor (eg: create project, import asset or setup package). If you are completely new to Unity, try to start from reading Unity offical [document](https://docs.unity3d.com/Manual/UnityOverview.html), it's never too late to learn!
