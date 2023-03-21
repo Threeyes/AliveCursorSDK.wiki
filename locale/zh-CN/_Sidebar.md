@@ -3,10 +3,10 @@
 
 ***
 
-* **[🏰 Home](Home)**
-* **[⚙️ 1. Setup SDK](1.-Setup-SDK)**
-* **[📋 2. Item Manager](2.-Item-Manager)**
-* **[🔧 3. Edit item](3.-Edit-item)**
-* **[📦 4. Build item](4.-Build-item)**
-* **[🚀 5. Upload item](5.-Upload-item)**
-* **[🌟 6. Tips](6.-Tips)**
+* **[🏰 Home](Home-zh-CN)**
+* **[⚙️ 1. Setup SDK](1.-Setup-SDK-zh-CN)**
+* **[📋 2. Item Manager](2.-Item-Manager-zh-CN)**
+* **[🔧 3. Edit item](3.-Edit-item-zh-CN)**
+* **[📦 4. Build item](4.-Build-item-zh-CN)**
+* **[🚀 5. Upload item](5.-Upload-item-zh-CN)**
+* **[🌟 6. Tips](6.-Tips-zh-CN)**
