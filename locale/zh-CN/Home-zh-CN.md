@@ -1,5 +1,5 @@
 欢迎查看AliveCursor wiki.
-先按照这个[指南](https://github.com/Threeyes/AliveCursorSDK)创建项目以及安装SDK，然后你就能创建和上传Item到AliveCursor的[创意工坊](https://steamcommunity.com/app/1606490/workshop/).
+先按照这个[指南](https://github.com/Threeyes/AliveCursorSDK)创建项目以及安装SDK，然后你就能创建和上传Item到躁动光标的[创意工坊](https://steamcommunity.com/app/1606490/workshop/).
 
 # 注意
 *本教程假设您知道如何使用Unity编辑器（例如：创建项目、导入资源或安装package）。如果您是新手，请尝试先阅读[Unity官方文档](https://docs.unity3d.com/Manual/UnityOverview.html)，学习永远不迟！
