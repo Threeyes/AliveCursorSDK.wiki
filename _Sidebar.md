@@ -1,4 +1,4 @@
-[![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/Threeyes/AliveCursorSDK/wiki/Home-zh-CN) 
+[![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/Threeyes/AliveCursorSDK/wiki/locale/zh-CN/Home) 
  [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Threeyes/AliveCursorSDK/wiki/Home)
 
 ***
