@@ -1,1 +1,1 @@
-Threeyes - The laziest programmer in the Worl
+Everything can be fun!
