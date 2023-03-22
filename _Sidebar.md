@@ -5,7 +5,7 @@
 
 * **[🏰 Home](Home)**
 * **[⚙️ 1. Setup SDK](1.-Setup-SDK)**
-* **[📋 2. Item Manager](2.-Item-Manager)**
+* **[📑 2. Item Manager](2.-Item-Manager)**
 * **[🔧 3. Edit item](3.-Edit-item)**
 * **[📦 4. Build item](4.-Build-item)**
 * **[🚀 5. Upload item](5.-Upload-item)**
