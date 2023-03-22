@@ -1,5 +1,7 @@
-[![zh-CN](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cn.png)](https://github.com/Threeyes/AliveCursorSDK/wiki/Home-zh-CN) 
- [![en-US](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png)](https://github.com/Threeyes/AliveCursorSDK/wiki/Home)
+<p float="left">
+  <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home-zh-CN"><img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/cn.png"/></a>
+    <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home"><img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/us.png"/></a>
+</p>
 
 ***
 
