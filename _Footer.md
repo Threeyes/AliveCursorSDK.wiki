@@ -1,1 +1,1 @@
-Everything can be fun!
+Everything can be fun😎!

@@ -1,1 +1,1 @@
-Everything can be fun!
+任何事物都能变得有趣😎！
