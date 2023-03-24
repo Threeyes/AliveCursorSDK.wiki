@@ -1,7 +1,6 @@
-# Scripting
 You can write you own code just like other unity project.
 
-## Access to Manager Instance
+# Access to Manager Instance
 You can access different kind of manager instance via AC_ManagerHolder:
 ```c#
 public static class AC_ManagerHolder
@@ -23,7 +22,7 @@ public static class AC_ManagerHolder
 }
 ```
 
-## Interfaces
+# Interfaces
 You can receive callback by inheric from the following interfaces:
 
 * IAC_Manager_ModInitHandler: Called when `mod scene inited/deinited`.
@@ -35,7 +34,7 @@ You can receive callback by inheric from the following interfaces:
 * IAC_SystemWindow_ChangedHandler: Called when `active system display's state changed(eg: resolution changed or display changed)`.
 
 
-## Restrictions
+# Restrictions
 For security reasons, some scripts are not allow to included in mods:
 
 **Assembly**：
@@ -57,6 +56,6 @@ For security reasons, some scripts are not allow to included in mods:
 **Member**：
 * UnityEngine.Application.Quit
 
-### Note
+## Note
 * Custom script inherit from `ScriptableObject` is not supported, any references to these objects will resolve to null after built.
 * You can check out my [AliveCursor_ModUploader](https://github.com/Threeyes/AliveCursor_ModUploader) sample project for better understanding.

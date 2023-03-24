@@ -1,4 +1,3 @@
-# Third-Party Plugins
 These's are some popular plugins in the project which are provided by other Unity developers or Unity Technologies, you can find them in `Packages/AliveCursorSDK/Threeyes/Plugins` folder or `PackageManager` Window. Here's the list:
 * **[DoTween](https://github.com/Demigiant/dotween)**: _A Unity C# animation engine._
 * **[SplineMesh](https://github.com/methusalah/SplineMesh)**: _A Unity plugin to create curved content in real-time with bézier curves._

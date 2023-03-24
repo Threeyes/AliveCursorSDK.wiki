@@ -1,8 +1,6 @@
-
-# 编写脚本
 你可以像其他Unity项目一样编写自己的代码。
 
-## 获取Manager单例
+# 获取Manager单例
 通过AC_ManagerHolder静态类可获取躁动光标的各个Manager单例:
 ```c#
 public static class AC_ManagerHolder
@@ -24,7 +22,7 @@ public static class AC_ManagerHolder
 }
 ```
 
-## 接口
+# 接口
 通过继承以下接口可接收回调：
 * IAC_Manager_ModInitHandler: `Mod场景被加载/卸载`。
 * IAC_CursorState_ChangedHandler: `光标状态改变`。
@@ -35,7 +33,7 @@ public static class AC_ManagerHolder
 * IAC_SystemWindow_ChangedHandler: `当前激活系统窗口改变（如分辨率变化或当前显示屏改变）`。
 
 
-## 限制
+# 限制
 出于安全原因，某些脚本不允许包含在mods中：
 
 **Assembly**：
@@ -57,6 +55,6 @@ public static class AC_ManagerHolder
 **Member**：
 * UnityEngine.Application.Quit
 
-### 注意
+## 注意
 * 不支持继承`ScriptableObject`的自定义脚本，对这些脚本实例的任何引用都将在打包后解析为null。
 * 下载我的[AliveCursor_ModUploader](https://github.com/Threeyes/AliveCursor_ModUploader)模板项目可以更好地理解以上内容。

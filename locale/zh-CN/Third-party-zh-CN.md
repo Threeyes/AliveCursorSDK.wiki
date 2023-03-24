@@ -1,5 +1,3 @@
-
-# 第三方插件
 SDK集成了由其他开发者及UNity官方提供的第三方插件，你可以在`Packages/AliveCursorSDK/Threeyes/Plugins`目录或`PackageManager`窗口中找到它们，以下是清单:
 * **[DoTween](https://github.com/Demigiant/dotween)**: _C#动画引擎。_
 * **[SplineMesh](https://github.com/methusalah/SplineMesh)**: _使用贝塞尔曲线实时创建曲线内容。_

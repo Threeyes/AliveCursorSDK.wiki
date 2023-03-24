@@ -1,7 +1,5 @@
-
-# SDK模块
-
-**EventPlayer**: 该模块扩展了Unity内置的事件系统，提供了针对延迟、重复、倒计时等功能组件，你可以打开`PackageManager`窗口并导入`AliveCursorSDK/EventPlayer`案例来了解更多。 EventPlayer是本人发布到[Unity官方商店](https://assetstore.unity.com/packages/tools/visual-scripting/event-player-116731)的插件之一，经过数年迭代已经较为稳定易用。
+**EventPlayer**: 该模块扩展了Unity内置的事件系统，提供了针对延迟、重复、倒计时等功能组件，你可以打开`PackageManager`窗口并导入`AliveCursorSDK/EventPlayer`案例来了解更多。
+EventPlayer是本人发布到[Unity官方商店](https://assetstore.unity.com/packages/tools/visual-scripting/event-player-116731)的插件之一，经过数年迭代已经较为稳定易用。
 
 **Action**: 该模块提供了动画变化、数字变换等常见的行为，你可以打开`PackageManager`窗口并导入`AliveCursorSDK/Action`案例来了解更多。如使用该模块，需要先创建特定的`SOAction`资源，然后创建一个挂有`EventPlayer_SOAction/AC_XXXBehaviour`组件并使用该SOAction资源的游戏对象。因为以资源的形式存储具体行为，所以它有以下优点:
 * 编辑器模式中，任何运行时修改即使退出播放模式也会被存储；
