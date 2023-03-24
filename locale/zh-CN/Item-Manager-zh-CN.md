@@ -1,4 +1,4 @@
-# Item Manager
+# Item管理器
 单击顶部菜单按钮`Alive Cursor/Item Manager`可以打开打开`Item Manager`窗口，在这里可管理所有Item的信息。它有以下面板: 
 
 ## 创建面板
