@@ -12,7 +12,7 @@
 3. **[🔧编辑Item](Edit-Item-zh-CN)**
 4. **[📦打包Item](Build-Item-zh-CN)**
 5. **[🚀上传Item](Upload-Item-zh-CN)**
-6. **[🌟提示](Tips)**
+6. **[🌟提示](Tips-zh-CN)**
 
 ## 🐯 Advanced
 1. **[📣SDK介绍](SDK-Introduction-zh-CN)**
