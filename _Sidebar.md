@@ -4,11 +4,18 @@
 </p>
 
 ***
+**[🏰 Home](Home)**
 
-* **[🏰 Home](Home)**
-* **[⚙️ 1. Setup SDK](1.-Setup-SDK)**
-* **[📑 2. Item Manager](2.-Item-Manager)**
-* **[🔧 3. Edit item](3.-Edit-item)**
-* **[📦 4. Build item](4.-Build-item)**
-* **[🚀 5. Upload item](5.-Upload-item)**
-* **[🌟 6. Tips](6.-Tips)**
+## 😸 Base
+1. **[⚙️Setup SDK](Setup-SDK)**
+2. **[📑Item Manager](Item-Manager)**
+3. **[🔧Edit Item](Edit-Item)**
+4. **[📦Build Item](Build-Item)**
+5. **[🚀Upload Item](Upload-Item)**
+6. **[🌟Tips](Tips)**
+
+## 🐯 Advanced
+1. **[📣SDK-Introduction](SDK-Introduction)**
+2. **[💼SDK Modules](SDK-Modules)**
+3. **[👒Third-party](Third-party)**
+4. **[🎹Scripting](Scripting)**
