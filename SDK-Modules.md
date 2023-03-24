@@ -1,4 +1,4 @@
-# Modules
+# SDK Modules
 
 ## EventPlayer
 This module will help you visual reorder, reorganize or deactive events, and execute them at desire time. You can open `PackageManager` window and import `AliveCursorSDK/EventPlayer` samples for more detail. EventPlayer is one of my plugins published on [AssetStore](https://assetstore.unity.com/packages/tools/visual-scripting/event-player-116731), it has become relatively stable and easy to use. 

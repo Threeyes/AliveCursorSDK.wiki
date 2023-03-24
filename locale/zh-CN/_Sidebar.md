@@ -4,11 +4,18 @@
 </p>
 
 ***
+**[🏰 主页](Home-zh-CN)**
 
-* **[🏰 主页](Home-zh-CN)**
-* **[⚙️ 1.设置SDK](1.-Setup-SDK-zh-CN)**
-* **[📑 2.Item管理器](2.-Item-Manager-zh-CN)**
-* **[🔧 3.编辑item](3.-Edit-item-zh-CN)**
-* **[📦 4.打包item](4.-Build-item-zh-CN)**
-* **[🚀 5.上传item](5.-Upload-item-zh-CN)**
-* **[🌟 6.提示](6.-Tips-zh-CN)**
+## 😸 Base
+1. **[⚙️设置SDK](Setup-SDK-zh-CN)**
+2. **[📑Item管理器](Item-Manager-zh-CN)**
+3. **[🔧编辑Item](Edit-Item-zh-CN)**
+4. **[📦打包Item](Build-Item-zh-CN)**
+5. **[🚀上传Item](Upload-Item-zh-CN)**
+6. **[🌟提示](Tips)**
+
+## 🐯 Advanced
+1. **[📣SDK介绍](SDK-Introduction-zh-CN)**
+2. **[💼SDK模块](SDK-Modules-zh-CN)**
+3. **[👒第三方插件](Third-party-zh-CN)**
+4. **[🎹编写脚本](Scripting-zh-CN)**

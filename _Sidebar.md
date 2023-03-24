@@ -15,7 +15,7 @@
 6. **[🌟Tips](Tips)**
 
 ## 🐯 Advanced
-1. **[📣SDK-Introduction](SDK-Introduction)**
+1. **[📣SDK Introduction](SDK-Introduction)**
 2. **[💼SDK Modules](SDK-Modules)**
 3. **[👒Third-party](Third-party)**
 4. **[🎹Scripting](Scripting)**
