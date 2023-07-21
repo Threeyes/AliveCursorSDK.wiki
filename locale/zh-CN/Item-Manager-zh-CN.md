@@ -22,7 +22,7 @@
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/180031794-ae95fe93-6efa-49a9-8c3a-cd78f3bffd3a.png)
 
 ## 上传面板
-这个面板用于[上传Item](5.-Upload-item)到W orkshop. 
+这个面板用于[上传Item](5.-Upload-item)到Workshop. 
 
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/180032147-080491a1-7298-40a2-8c75-6fda4b6581d8.png)
 
