@@ -18,4 +18,4 @@ These's are some popular plugins in the project which are provided by other Unit
 
 **PS**: I try to add different kind of plugins to make this project even more interesting, so if you know about other excellent plugins, feel free to contact me, I will try to test&add them to the latest SDK version if they are:
 * Well-Designed& Well–Documented.
-* Published in git/upm with free&open source license, following the rule of [Unity Custom Pacakge](https://docs.unity3d.com/Manual/CustomPackages.html).
+* Published in git/upm with free&open source license, following the rule of [Unity Custom Package](https://docs.unity3d.com/Manual/CustomPackages.html).
