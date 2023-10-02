@@ -18,4 +18,4 @@ SDK集成了由Unity官方或其他开发者提供的第三方插件，你可以
 
 **注意**：我为了使这个项目更有意思，会不断添加新的插件，所以如果你知道其他优秀的插件，请随时联系我，我会尽量测试并将它们添加到最新的SDK版本中，只要它们：
 * 功能优秀，文档齐全；
-* 通过git/upm发布，并且提供了免费开源的许可，并遵循[Unity自定义Pacakge规则](https://docs.unity3d.com/Manual/CustomPackages.html)。
+* 通过git/upm发布，并且提供了免费开源的许可，并遵循[Unity自定义Package规则](https://docs.unity3d.com/Manual/CustomPackages.html)。
