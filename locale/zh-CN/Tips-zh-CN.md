@@ -11,6 +11,9 @@
 * **[Mixamo](https://www.mixamo.com/)**: _为游戏、电影等3D角色提供动画。__
 * **[AssetStore](https://assetstore.unity.com/)**: _Unity官方商店。_
 
+## 渲染
+* **[MeasuredMaterialLibraryURP](https://github.com/Unity-Technologies/MeasuredMaterialLibraryURP)**: _提供URP模式下各类材料和ShaderGraph案例_
+
 # 创意
 《躁动光标》的神奇之处在于，你可以把熟悉的一切物品都放在屏幕上（比如游戏中的角色），而且它们不必老老实实作为鼠标使用，你能够在此基础上创造出多人游戏或可互动电影等令人惊叹的Mod，甚至玩出更多花样。
 

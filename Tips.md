@@ -12,6 +12,10 @@ Here's some sites you can download models (let me know if you have better ones):
 
 * **[AssetStore](https://assetstore.unity.com/)**: _Unity's official store._
 
+## Rendering
+* **[MeasuredMaterialLibraryURP](https://github.com/Unity-Technologies/MeasuredMaterialLibraryURP)**: _Provide different materials and shadergraph cases in URP mode_
+
+
 # Ideas
 The magic part of AliveCursor is that you can put everything that you are familiar with on Screen (like a character from game), and they don't have to stick with System Poitner all the time, I will not be shock if you create some amazing workshop items such as a multiplayer game or an interactable movie.
 
