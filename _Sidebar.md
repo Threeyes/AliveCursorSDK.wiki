@@ -1,6 +1,6 @@
 <p float="left">
-  <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home-zh-CN"><img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/cn.png"/></a>
-    <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home"><img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/us.png"/></a>
+  <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home-zh-CN">中文</a>
+    <a href="https://github.com/Threeyes/AliveCursorSDK/wiki/Home">English</a>
 </p>
 
 ***
