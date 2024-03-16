@@ -1,4 +1,4 @@
-# 资源
+AliveDesktopSDK.# 资源
 从头开始创建资源总是很困难的，幸运的是，网上有很多免费的优秀资产供你学习或下载。
 
 **注意**：
@@ -28,8 +28,7 @@
 ## 优化
 
 你有没有抱怨过某款游戏的优化太烂？用户的计算机配置各异，他们显然不希望《躁动光标》的一个Item占用了计算机所有的资源。你可以按照以下的提示来优化场景：
-* [Unity官方优化指南](https://learn.
-unity.com/tutorial/introduction-to-optimization-in-unity#)
+* [Unity官方优化指南](https://learn.unity.com/tutorial/introduction-to-optimization-in-unity#)
 * 通常情况下，光标模型不会在屏幕上占据太多空间，因此不建议使用带复杂细节的模型，因为用户根本注意不到。
 
 ## 但是...
