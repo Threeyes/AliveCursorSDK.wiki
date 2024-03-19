@@ -1,5 +1,5 @@
 # Item管理器
-单击顶部菜单按钮`Alive Cursor/Item Manager`可以打开打开`Item Manager`窗口，在这里可管理所有Item的信息。它有以下面板: 
+单击顶部菜单按钮`Alive Cursor/Item Manager`可以打开`Item Manager`窗口，在这里可管理所有Item的信息。它有以下面板: 
 
 ## 创建面板
 在`New Item Name`输入框中键入新Item的名称，然后点击`Create`按钮，程序将在`Assets/Items`目录下创建同名的文件夹以存储Item相关资源。
