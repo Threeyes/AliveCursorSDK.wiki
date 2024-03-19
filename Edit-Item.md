@@ -53,6 +53,7 @@ You can toggle this feature in `Assets/Resources/Threeyes/AliveCursorSDKSetting.
 
 ## Entry scene
 This scene contain your item's models and scripts.
+![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/20240319171636.png)
 
 ### Gameobjects and Components
 Here's some gameobjects might be in this scene:

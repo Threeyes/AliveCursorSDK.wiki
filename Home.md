@@ -6,4 +6,4 @@ Follow this [guide](https://github.com/Threeyes/AliveCursorSDK) to create projec
 * If you know about scripting (which is recommended but not required),You can contain `logic` in mod by:
 >* Writing custom scripts.
 >* Using [Visual Scripting](https://docs.unity3d.com/Packages/com.unity.visualscripting@1.7/manual/index.html).
->* Using SDK Modules (eg: Action, EventPlayer). 
+>* Using [SDK Modules](SDK-Modules.md) (For example: Action, EventPlayer). 

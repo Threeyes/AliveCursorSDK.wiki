@@ -6,4 +6,4 @@
 * 如果你了解编程（非必要技能），那么可用通过以下方式在Mod中增加逻辑：
 >* 编写自定义脚本；
 >* 使用Unity官方可视化编程插件[Visual Scripting](https://docs.unity3d.com/Packages/com.unity.visualscripting@1.7/manual/index.html)；
->* 使用SDK提供的功能模块（如Action和EventPlayer）。
+>* 使用SDK提供的[功能模块](SDK-Modules-zh-CN)（如Action和EventPlayer）。
