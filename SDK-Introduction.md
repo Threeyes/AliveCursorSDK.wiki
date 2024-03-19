@@ -5,4 +5,4 @@ SDK provided some share assets like prefabs, configs or textures. You can find t
 
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/180972252-ef51b116-3d47-400f-950f-75235aeb85c9.png)
 
-**PS**: These assets are readonly, meaning that any change to these file will not save after built (Except prefab because it get saved in scene file).
+**PS**: These assets are readonly, meaning that any change to these file will not save after built (Except for prefab instances, as all modifications are stored in the scene file).
