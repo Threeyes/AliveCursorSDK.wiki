@@ -51,6 +51,7 @@
 
 ## Entry 场景
 该场景包含了Item的模型以及逻辑。
+
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/20240319171636.png)
 
 ### 游戏对象及组件
