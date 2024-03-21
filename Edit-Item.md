@@ -49,7 +49,7 @@ This manager help you place item as per specifications, also display infos about
 
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/180350007-1be6bea9-72da-41bc-b3b0-5401e710603c.png)
 
-You can toggle this feature in `Assets/Resources/Threeyes/AliveCursorSDKSetting.asset` config file.
+You can toggle this feature in `Assets/Resources/Threeyes/SteamworksEditorSetting.asset` config file.
 
 ## Entry scene
 This scene contain your item's models and scripts.

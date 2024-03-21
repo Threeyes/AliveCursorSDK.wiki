@@ -45,7 +45,7 @@
 * **SceneManager**: 管理场景变换。
 
 ### AssistantManager
-该物体组主要辅助你按照规范摆放Item，以及通过UGUI显示光标状态，你可以通过修改`Assets/Resources/Threeyes/AliveCursorSDKSetting.asset`配置文件来开关其辅助功能。默认它会使用Gizmo显示光标的默认原点以及边界:
+该物体组主要辅助你按照规范摆放Item，以及通过UGUI显示光标状态，你可以通过修改`Assets/Resources/Threeyes/SteamworksEditorSetting.asset`配置文件来开关其辅助功能。默认它会使用Gizmo显示光标的默认原点以及边界:
 
 ![image](https://github.com/Threeyes/AliveCursorSDK/wiki/images/180350007-1be6bea9-72da-41bc-b3b0-5401e710603c.png)
 
